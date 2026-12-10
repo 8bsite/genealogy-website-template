@@ -14,15 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:tabs`: `.tabs__tab` `data-8b-section`
-  - `section-script:case`: `.case__chart` `.case__person` `.case__dot`
-  - `section-script:letters`: `data-8b-motion` `.letters__track`
-  - `section-script:contact`: `.contact__form` `.contact__status` `.contact__copy` `data-copy` `data-done` `data-sent`
-  - `scene-script:reading-window`: `.archives__frame` `.archives__ledger` `.archives__name`
-  - `scene-script:thread`: `.method__slips`
-  - `scene-script:fee-slip`: `.fees__body` `.fees__item` `.fees__name` `.fees__amount`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - The pedigree chart is read by index: the first entry is the client, then two parents for each entry in order (entries 2n+1 and 2n+2), and the generation of a line comes from its position. section-script:case draws the connecting lines from that order, and scene:generations times each generation from the entry's --i (1 + 2 + 4 + 8 entries). Keep fifteen entries or rework the generations in both.
 - The four portraits start the people scene joined in one block: the start offsets are inline variables on each li of .people__grid (--people-div-people-stamp-translate-from and its -2, -m and -2-m variants), set for four columns on wide screens and two on phones. Keep four portraits in this order, or the block does not close.
 - The method thread is an SVG path that scene-script:thread draws from the positions of the four slips, and each slip straightens on a range timed from its --i; the fee slip is built by scene-script:fee-slip from each .fees__item's .fees__name and .fees__amount, so keep those classes.
@@ -39,7 +31,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - Book a visit link in the reading room section: now #contact; owner's target: your visit booking page or an appointment form.
 - Email address and the copy button in the contact section: now a mailto link to hello@kinfold.example; the button copies the address; owner's target: your enquiry address.
 - Phone link in the contact section: now tel:+441904000000; owner's target: your office phone number.
-- The form in `#contact` (fields `scope`, `name`, `email`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `scope`, `name`, `email`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Kinfold (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (12, Unsplash: opening 2, archives 1, folder 4, people 4, room 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.

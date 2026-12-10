@@ -1,6 +1,6 @@
 # Free HTML genealogy website template with scroll animations and no libraries
 
-Genealogy website template: one free HTML file for a family history research service that hands clients a bound folder. It has a worked family tree, three fixed-price packages, four researchers and an enquiry form, set as pale paper sheets with coloured index tabs on a black desk. The scroll motion is CSS, with no JavaScript libraries.
+Genealogy website template: free HTML in one file, made for a family history research service whose clients leave with a bound folder. It has a worked family tree, three fixed-price packages, four researchers and an enquiry form, laid out as pale paper sheets with coloured index tabs on a black desk. Scrolling is animated in CSS, with no JavaScript library.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![one HTML file: no build](https://img.shields.io/badge/one%20HTML%20file-no%20build-orange) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
 
@@ -27,18 +27,18 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my research service: firm name and town, how a case runs and how long it takes, what the client receives in the folder, one sample case, researchers and specialties, fixed packages with prices, reading room address and hours, enquiry email and phone>. Replace demo text and photos first. Motion is CSS scroll-driven animation plus the inline kit: keep the gate script, ids, data-8b attributes, listed classes, fifteen chart entries and four researchers; add no library. Never invent fees.
 ```
 
-Vibe coding this genealogy website template for Claude Code or Cursor goes fastest when you hand over the facts only the firm has: town, method and timeline, folder contents, one real or anonymised case, researchers, fees, reading room hours and enquiry address. The agent replaces the demo text first, then the photos, which include stock portraits of real people. The pedigree chart is read by position: entry one is the client, then two parents per entry.
+When you vibe code this genealogy website template in Claude Code or Cursor, start by giving the agent what only your firm knows: the town, the method and timeline, what goes in the folder, one real or anonymised case, the researchers, the fees, reading room hours and the enquiry address. It swaps the demo wording first and the photos next, and those photos include stock portraits of real people. Position decides the pedigree chart: entry one is the client, then two parents per entry.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=genealogy-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
 ## Sections and motion
 
 - **Navigation**: six fixed index tabs in four paper colours: Cover, Archive, Case, People, Fees, Write; down the right edge on wide screens, along the top on phones. The current tab sticks out further and a hovered tab slides out of the sheet edge, both by CSS and both still running with reduced motion.
-- **One photo. Four spellings.**: the first sheet: heading "One photo. Four spellings.", intro, two links, four spellings of a surname with their sources, two stamped photos and a ghost word. Smooth wheel scrolling throughout. On load the heading rises, the intro, buttons and four spelling rows slide up in turn and the two stamped photos settle.
+- **One photo. Four spellings.**: the first sheet: heading "One photo. Four spellings.", intro, two links, four spellings of a surname with their sources, two stamped photos and a ghost word. Mouse wheel movement is eased on every sheet of the desk. When the page opens, the heading rises, then the intro, buttons and four spelling rows slide up one after another while the two stamped photos settle.
 - **Every hand is readable**: a ledger photo beside five kinds of entries; with scroll motion on, a moving magnifier reads them off it. With your scroll, a paper-edged window with an enlarged copy of the ledger travels down the dimmed photo while the five list titles are underlined one by one.
 - **How a case runs**: how a case runs: four step slips, joined by a thread that draws itself while scroll motion is on. An ink thread draws itself from slip to slip as you scroll, each tilted slip straightens onto its place when the thread reaches it, and a highlighter tint sweeps in behind each step label.
 - **Inside every folder**: what is in the client folder: four tabs (Tree, Records, Maps, Story), each with a photo, text and two points. The tabs switch the four panels, with arrow keys, Home and End supported, and each photo drops into place the first time it comes into view.
-- **The Marr folder**: a worked example: a family tree of twelve named people and three open question marks, growing back four generations. The chart sticks for about one and a half screens of scrolling, starts zoomed on the client and pulls back while each generation's lines draw, dots appear and names wipe in.
+- **The Marr folder**: a worked example: a family tree of twelve named people and three open question marks, growing back four generations. The pedigree chart stays pinned while you scroll roughly a screen and a half, starts zoomed on the client and pulls back while each generation's lines draw, dots appear and names wipe in.
 - **Who does the reading**: four researchers as stamp portraits with a name and a specialty. The four portraits start joined in a perforated block and tear apart into their places with your scroll, four in a row on wide screens and two by two on phones, while the names wipe in.
 - **Letters back**: five client letters on slips that roll slowly sideways while scroll motion is on, a grid otherwise. The five letter slips drift left in a slow 70 second loop while the row is on screen, pausing on hover and focus; without scroll motion they wrap into a grid.
 - **Bring the shoebox**: the reading room: heading, how to bring the family papers, a visit card with address and hours, and a room photo. As you scroll the room photo grows from a small tilted stamp to the full desk width while its image settles from a close crop.
@@ -62,15 +62,18 @@ No agent? Click **[Use this template](https://github.com/new?template_name=genea
 
 ## Questions
 
-**Does the enquiry form send anything?**  
-No. As shipped it checks the fields, shows a thank-you line and resets, and sends nothing. Connect Formspree or Netlify Forms, or delete the form and its script. Without JavaScript there is no thank-you line, and the email copy button needs it and an https page.
+**Which parts of the page should stay, and how does Firefox display it?**  
+Do not touch the gate script, ids, data-8b attributes, listed classes, four portraits or fifteen chart entries. Firefox today, and anyone with reduced motion, gets no CSS scroll-driven animation and no smooth wheel: the family tree shows complete, the fee slip never turns and the letters wrap into a grid. Hovers still work.
 
-**Can I get a site like this without editing code?**  
-Yes, through a different route. [8B's AI website builder](https://8b.com/) designs a new site from a sentence, not this template. Designing and restyling are free; publishing with hosting and SSL, full HTML export and AI edits in chat are on Pro at $9 a month billed yearly. It also runs inside Claude and ChatGPT.
+**Does the enquiry form send anything?**  
+No. Not yet. As delivered, the enquiry form checks the fields, prints a thank-you line and empties itself, yet no enquiry leaves the page. To change that, route submissions through Formspree or Netlify Forms, or take out the form and its script. With JavaScript off no thank-you line shows, and the email copy button needs JavaScript and an https page.
+
+**Is there a way to have a research firm site like this without touching code?**  
+Yes, by another path. Yes, with [8B's AI website builder](https://8b.com/). It turns one sentence about your genealogy practice into a fresh site design instead of this template. It works inside Claude and ChatGPT. Designing or restyling costs nothing; full HTML export, publishing with hosting and SSL, and AI edits in chat sit on Pro: $9 a month, billed yearly.
 
 ## Is it the right base?
 
-It suits a small research service that sells fixed packages and runs a reading room. A practice that bills by the hour and wants a firmer tone suits the [law firm](https://8b.com/templates/fellgate/) template better. The paper motion needs no animation library: about 28 KB of code gzipped against 73 KB and three more requests for the GSAP version. The weak spot is navigation: six index tabs are the only fixed navigation, with no wordmark or menu, and their vertical labels are small on wide screens.
+It suits a small research service that sells fixed packages and runs a reading room. A practice that bills by the hour and wants a firmer tone suits the [law firm](https://8b.com/templates/fellgate/) template better. Moving the paper takes no animation library: about 28 KB of gzipped code, whereas the GSAP edition weighs 73 KB and adds three more requests. Navigation is the weak spot: six index tabs are all that stays fixed, with no wordmark or menu, and their vertical labels look small on wide screens.
 
 ## Before you publish
 
@@ -79,7 +82,7 @@ It suits a small research service that sells fixed packages and runs a reading r
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 112 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 113+ (it uses color-mix(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 121 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
 A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.4 from jsDelivr, 105 KB; its scroll motion also plays in Firefox. Use one of the two files.
 
