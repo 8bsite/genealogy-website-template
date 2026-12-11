@@ -63,7 +63,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=genea
 ## Questions
 
 **Which parts of the page should stay, and how does Firefox display it?**  
-Do not touch the gate script, ids, data-8b attributes, listed classes, four portraits or fifteen chart entries. Firefox today, and anyone with reduced motion, gets no CSS scroll-driven animation and no smooth wheel: the family tree shows complete, the fee slip never turns and the letters wrap into a grid. Hovers still work.
+Do not touch the gate script, ids, data-8b attributes, listed classes, four portraits or fifteen chart entries. Firefox today, and anyone with reduced motion, gets no CSS scroll-driven animation and no smooth wheel: the family tree shows complete, the fee slip never turns and the letters wrap into a grid. Hovers still work. The nextjs folder keeps these scenes as CSS too, so it works as one of the [Next.js animation examples](https://8b.com/templates/animated-nextjs/) with no animation package.
 
 **Does the enquiry form send anything?**  
 No. Not yet. As delivered, the enquiry form checks the fields, prints a thank-you line and empties itself, yet no enquiry leaves the page. To change that, route submissions through Formspree or Netlify Forms, or take out the form and its script. With JavaScript off no thank-you line shows, and the email copy button needs JavaScript and an https page.
@@ -79,6 +79,15 @@ It suits a small research service that sells fixed packages and runs a reading r
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, email, phone, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/genealogy-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

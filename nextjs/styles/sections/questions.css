@@ -1,0 +1,26 @@
+/* section:questions: from the HTML version's <style data-8b-part="section:questions"> block */
+@layer template.sections {
+#questions { padding: 8px 0; }
+#questions .questions__sheet { overflow: clip; padding: 44px var(--space-1) 120px; display: grid; gap: 22px; }
+#questions .questions__head, #questions .questions__list { position: relative; z-index: 1; }
+#questions .questions__head { display: grid; gap: 18px; align-content: start; }
+#questions .questions__title { font-size: clamp(42px, 11vw, 84px); }
+#questions .questions__list { border-top: 1px solid var(--color-6); }
+#questions .questions__item { border-bottom: 1px solid var(--color-6); }
+#questions .questions__q { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 2px; cursor: pointer; list-style: none; }
+#questions .questions__q::-webkit-details-marker { display: none; }
+#questions .questions__q:focus-visible { outline: 2px solid var(--color-6); outline-offset: 2px; }
+#questions .questions__label { position: relative; isolation: isolate; }
+#questions .questions__label::before { content: ""; position: absolute; inset: -2px -4px; z-index: -1; background: var(--color-5); transform: scaleX(0); transform-origin: 0 50%; transition: transform .45s cubic-bezier(.3,.7,.2,1); }
+@media (hover: hover) { #questions .questions__q:hover .questions__label::before { transform: scaleX(1); } }
+#questions .questions__mark { position: relative; flex: none; width: 16px; height: 16px; transition: transform .35s; }
+#questions .questions__mark::before, #questions .questions__mark::after { content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 2px; background: var(--color-6); }
+#questions .questions__mark::after { transform: rotate(90deg); }
+#questions .questions__item[open] .questions__mark { transform: rotate(45deg); }
+#questions .questions__a { padding: 0 2px 22px; max-width: 38em; }
+#questions .questions__ghost { position: absolute; left: -2%; bottom: -.3em; }
+@media (min-width: 900px) {
+  #questions { padding: 14px 0; }
+  #questions .questions__sheet { grid-template-columns: 1fr 1.5fr; column-gap: 40px; padding: 56px 26px 170px; }
+}
+}

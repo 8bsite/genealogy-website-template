@@ -1,0 +1,20 @@
+/* section:method: from the HTML version's <style data-8b-part="section:method"> block */
+@layer template.sections {
+#method { padding: 8px 0; }
+#method .method__sheet { overflow: clip; padding: 44px var(--space-1) 90px; display: grid; gap: 22px; }
+#method .method__title { font-size: clamp(42px, 11vw, 84px); position: relative; z-index: 1; }
+#method .method__lead { max-width: 30em; position: relative; z-index: 1; }
+#method .method__slips { position: relative; z-index: 1; display: grid; gap: 22px; margin-top: 8px; padding-left: 24px; }
+#method .method__slip { display: grid; gap: 10px; align-content: start; align-self: start; padding: 18px 20px 22px; max-width: 430px; }
+#method .method__slip:nth-of-type(even) { margin-left: 10px; }
+#method .method__num { justify-self: start; }
+#method .method__thread { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: -1; }
+#method .method__thread path { fill: none; stroke: var(--color-6); stroke-width: 1.5; }
+#method .method__ghost { position: absolute; right: -3%; bottom: -.32em; }
+@media (min-width: 900px) {
+  #method { padding: 14px 0; }
+  #method .method__sheet { padding: 56px 26px 130px; }
+  #method .method__slips { grid-template-columns: 1fr 1fr; column-gap: 70px; row-gap: 40px; padding: 10px 10px 40px; }
+  #method .method__slip:nth-of-type(even) { margin: 130px 0 0; }
+}
+}

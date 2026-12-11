@@ -1,0 +1,31 @@
+/* section:case: from the HTML version's <style data-8b-part="section:case"> block */
+@layer template.sections {
+#case { padding: 8px 0; }
+#case .case__sheet { overflow: clip; padding: 44px var(--space-1) 60px; }
+#case .case__head { position: relative; z-index: 1; display: grid; gap: 20px; }
+#case .case__title { font-size: clamp(42px, 11vw, 84px); }
+#case .case__lead { max-width: 32em; }
+#case .case__track { position: relative; z-index: 1; margin-top: 30px; }
+#case .case__chart { position: relative; display: grid; grid-template-columns: .8fr 1fr 1fr 1.15fr; grid-template-rows: repeat(8, minmax(58px, auto)); grid-auto-flow: column; column-gap: 8px; }
+#case .case__person { position: relative; align-self: center; display: grid; gap: 1px; padding-left: 15px; }
+#case .case__person--g0 { grid-row: span 8; }
+#case .case__person--g1 { grid-row: span 4; }
+#case .case__person--g2 { grid-row: span 2; }
+#case .case__dot { position: absolute; left: 0; top: 4px; width: 9px; height: 9px; border-radius: 50%; background: var(--color-6); }
+#case .case__person.is-open .case__dot { background: transparent; border: 1.5px solid var(--color-6); }
+#case .case__name { font-size: 13px; line-height: 1.15; }
+#case .case__person--g0 .case__name, #case .case__person--g1 .case__name { font-size: clamp(14px, 1.6vw, 20px); }
+#case .case__meta { font-size: 10px; color: var(--color-7); }
+#case .case__open { font-size: 13px; line-height: 1.3; color: var(--color-7); }
+#case .case__lines { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+#case .case__lines path { fill: none; stroke: var(--color-6); stroke-width: 1.2; }
+#case .case__ghost { position: absolute; right: -4%; bottom: -.32em; }
+@media (min-width: 900px) {
+  #case { padding: 14px 0; }
+  #case .case__sheet { padding: 56px 26px 90px; }
+  #case .case__head { grid-template-columns: 1fr 1fr; align-items: end; gap: 30px; }
+  #case .case__chart { grid-template-rows: repeat(8, minmax(64px, auto)); column-gap: 20px; }
+  #case .case__name { font-size: 15px; }
+  #case .case__meta { font-size: 11px; }
+}
+}

@@ -1,0 +1,15 @@
+/* scene:fee-slip: from the HTML version's <style data-8b-part="scene:fee-slip"> block */
+@layer template.scenes {
+[data-8b-live] #fees .fees__body { display: grid; gap: 0; }
+[data-8b-live] #fees .fees__slipcol { position: sticky; top: 46px; z-index: 2; height: 74px; margin: 0 -6px 6px; perspective: 900px; }
+[data-8b-live] #fees .fees__card { position: relative; height: 100%; transform-style: preserve-3d; transform: rotateX(calc(var(--fees-turn, 0) * -180deg)); transition: transform .7s cubic-bezier(.76, 0, .24, 1); }
+[data-8b-live] #fees .fees__face { position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; background: var(--color-8); color: var(--color-6); box-shadow: var(--shadow-1); -webkit-backface-visibility: var(--8b-keep, hidden); backface-visibility: hidden; }
+[data-8b-live] #fees .fees__face + .fees__face { transform: rotateX(180deg); }
+[data-8b-live] #fees .fees__face .fees__amount { font-size: 30px; }
+@media (min-width: 900px) {
+  [data-8b-live] #fees .fees__body { grid-template-columns: 250px 1fr; gap: 44px; align-items: start; }
+  [data-8b-live] #fees .fees__slipcol { top: 26vh; height: 230px; margin: 0; }
+  [data-8b-live] #fees .fees__face { flex-direction: column; align-items: flex-start; justify-content: space-between; padding: 22px 20px; }
+  [data-8b-live] #fees .fees__face .fees__amount { font-size: 50px; }
+}
+}

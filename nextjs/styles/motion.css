@@ -1,0 +1,24 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@property --motion-press-depth { syntax: '<number>'; inherits: true; initial-value: 1.8; }
+@property --motion-ink-sweep { syntax: '<number>'; inherits: true; initial-value: 1; }
+@layer template.scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] [data-8b-motion~="settle"] { animation-name: motion-settle-translate, motion-settle-rotate, motion-settle-scale; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="settle"].is-in { animation-play-state: running; }
+[data-8b-live] .l-sheet { view-timeline: --motion-press block; view-timeline-inset: 0; }
+[data-8b-live] [data-8b-motion~="press"]:not(.l-sheet *) { view-timeline: --motion-press block; view-timeline-inset: 0; }
+[data-8b-live] [data-8b-motion~="press"] { --press: var(--motion-press-depth); animation-name: motion-press---press; animation-timeline: --motion-press; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] [data-8b-motion~="ink"] { --ink: var(--motion-ink-sweep); animation-name: motion-ink---ink; animation-duration: 0.7s; animation-delay: 0s; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="ink"].is-in { animation-play-state: running; }
+@keyframes motion-settle-translate { 0% { translate: 0px -26px; } 100% { translate: 0px 0px; } }
+@keyframes motion-settle-rotate { 0% { rotate: var(--settle-rotate-from, -5deg); } 100% { rotate: var(--settle-rotate-to, 0deg); } }
+@keyframes motion-settle-scale { 0% { scale: 1.04; } 100% { scale: 1; } }
+@keyframes motion-press---press { 0% { --motion-press-depth: 0.15; } 100% { --motion-press-depth: 1.8; } }
+@keyframes motion-ink---ink { 0% { --motion-ink-sweep: 0; } 100% { --motion-ink-sweep: 1; } }
+[data-8b-live] [data-8b-motion~="roll"] { overflow: hidden; }
+[data-8b-live] [data-8b-motion~="roll"] .letters__track { display: flex; gap: 22px 18px; padding: 14px 16px 26px; flex-wrap: nowrap; justify-content: flex-start; width: max-content; animation: motion-roll 70s linear infinite; }
+[data-8b-live] [data-8b-motion~="roll"]:is(:hover, :focus-within) .letters__track { animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="roll"] .letters__item { flex: none; width: 290px; }
+@media (min-width: 900px) { [data-8b-live] [data-8b-motion~="roll"] .letters__item { width: 330px; } }
+@keyframes motion-roll { to { translate: -50% 0; } }
+}

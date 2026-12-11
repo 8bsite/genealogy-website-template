@@ -1,0 +1,22 @@
+/* section:room: from the HTML version's <style data-8b-part="section:room"> block */
+@layer template.sections {
+#room { padding: 8px 0; }
+#room .room__sheet { overflow: clip; padding: 44px var(--space-1) 40px; display: grid; gap: 22px; }
+#room .room__title, #room .room__lead, #room .room__details { position: relative; z-index: 1; }
+#room .room__title { font-size: clamp(42px, 11vw, 84px); }
+#room .room__lead { max-width: 30em; }
+#room .room__details { justify-self: start; display: grid; gap: 10px; padding: 16px 18px; transform: rotate(1.5deg); }
+#room .room__details .m-text { font-size: 15px; }
+#room .room__photo { padding: 8px 8px 0; }
+#room .room__frame { aspect-ratio: 4 / 5; --stamp-r: 7px; }
+#room .room__ghost { position: absolute; right: -2%; bottom: -.34em; }
+@media (min-width: 640px) { #room .room__frame { aspect-ratio: 16 / 10; } }
+@media (min-width: 900px) {
+  #room { padding: 14px 0; }
+  #room .room__sheet { grid-template-columns: 1.3fr 1fr; column-gap: 40px; padding: 56px 26px 70px; align-items: end; }
+  #room .room__title { grid-column: 1 / -1; }
+  #room .room__details { justify-self: end; }
+  #room .room__photo { padding: 14px 14px 0; }
+  #room .room__frame { aspect-ratio: auto; height: min(78vh, 680px); --stamp-r: 9px; }
+}
+}

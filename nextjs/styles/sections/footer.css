@@ -1,0 +1,16 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+#footer { position: relative; overflow: clip; padding: 70px 0 26px; color: var(--color-2); }
+#footer .footer__inner { display: grid; gap: 36px; }
+#footer .footer__cols { display: grid; gap: 28px; }
+#footer .footer__brand { display: grid; gap: 10px; max-width: 24em; }
+#footer .footer__nav ul { display: grid; gap: 6px; justify-items: start; }
+#footer .footer__press { position: relative; overflow: hidden; margin: 0 -8px; }
+#footer .footer__word { --footer-rake: 1; --footer-depth: 1; position: relative; z-index: 1; display: block; padding: 0 2%; color: var(--color-6); font-family: var(--font-2); font-size: clamp(96px, 24vw, 250px); font-weight: 400; line-height: 1.12; white-space: nowrap; user-select: none; text-shadow: calc(var(--footer-rake) * var(--footer-depth) * -1px) calc(var(--footer-depth) * -1px) calc(var(--footer-depth) * .6px) color-mix(in srgb, var(--color-2) 26%, transparent), calc(var(--footer-rake) * var(--footer-depth) * 1.2px) calc(var(--footer-depth) * 1.4px) calc(var(--footer-depth) * 1px) var(--color-1); }
+#footer .footer__light { position: absolute; top: -10%; bottom: -10%; left: 0; width: 46%; z-index: 0; background: radial-gradient(closest-side, color-mix(in srgb, var(--color-2) 16%, transparent), transparent); pointer-events: none; transform: translateX(110%); }
+#footer .footer__small { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; }
+@media (min-width: 900px) {
+  #footer { padding: 100px 0 30px; }
+  #footer .footer__cols { grid-template-columns: 1.5fr 1fr 1fr; gap: 40px; }
+}
+}

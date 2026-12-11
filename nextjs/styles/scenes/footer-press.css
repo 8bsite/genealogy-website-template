@@ -1,0 +1,12 @@
+/* scene:footer-press: from the HTML version's <style data-8b-part="scene:footer-press"> block */
+@property --footer-rake { syntax: '<number>'; inherits: true; initial-value: 1.5; }
+@property --footer-depth { syntax: '<number>'; inherits: true; initial-value: 1.8; }
+@layer template.scenes {
+[data-8b-live] #footer { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #footer .footer__word, [data-8b-live] #footer .footer__light { animation-timeline: --footer-t1; animation-range: cover 0% cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #footer .footer__word { animation-name: footer-span-footer-word---footer-rake, footer-span-footer-word---footer-depth; }
+[data-8b-live] #footer .footer__light { animation-name: footer-span-footer-light-translate; transform: none; }
+@keyframes footer-span-footer-word---footer-rake { 0% { --footer-rake: -1.5; } 100% { --footer-rake: 1.5; } }
+@keyframes footer-span-footer-word---footer-depth { 0% { --footer-depth: 0.4; } 100% { --footer-depth: 1.8; } }
+@keyframes footer-span-footer-light-translate { 0% { translate: -90% 0px; } 100% { translate: 110% 0px; } }
+}

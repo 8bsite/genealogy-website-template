@@ -1,0 +1,29 @@
+/* scene:reading-window: from the HTML version's <style data-8b-part="scene:reading-window"> block */
+@property --archives-ink { syntax: '<number>'; inherits: true; initial-value: 1; }
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #archives .archives__ledger { filter: brightness(.42) saturate(.6); }
+  [data-8b-live] #archives .archives__lens { position: absolute; left: 0; top: 0; width: 100%; height: 24%; overflow: hidden; outline: 2px solid var(--color-8); box-shadow: var(--shadow-1); pointer-events: none; }
+  [data-8b-live] #archives .archives__zoom { position: absolute; left: 0; top: 0; max-width: none; object-fit: cover; transform-origin: 0 0; }
+}
+}
+@layer template.scenes {
+[data-8b-live] #archives { timeline-scope: --archives-t1; }
+[data-8b-live] #archives .archives__frame .archives__lens, [data-8b-live] #archives .archives__frame .archives__zoom { animation-timeline: --archives-t1; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes archives-h3-archives-name---ink { 0% { --archives-ink: 0; } 0.002% { --archives-ink: 0.001; } 99.998% { --archives-ink: 0.999; } 100% { --archives-ink: 1; } }
+[data-8b-live] #archives .archives__frame .archives__lens { animation-name: archives-lens-travel; }
+[data-8b-live] #archives .archives__frame .archives__zoom { animation-name: archives-zoom-travel; width: 100%; height: calc(100% / .24); scale: 1.9; }
+@keyframes archives-lens-travel { 0% { translate: 0 0; } 100% { translate: 0 316.667%; } }
+@keyframes archives-zoom-travel { 0% { translate: -45% -10.8%; } 100% { translate: -45% -155.2%; } }
+@media (min-width: 900px) {
+  [data-8b-live] #archives .archives__inner { view-timeline: --archives-t1 block; view-timeline-inset: 0; }
+  [data-8b-live] #archives .archives__list > li > .archives__name { animation-name: archives-h3-archives-name---ink; animation-timeline: --archives-t1; animation-range: cover calc(8% + 18% * var(--i) + 34.12vh - 24.48vh * var(--i)) cover calc(18% + 18% * var(--i) + 20.52vh - 24.48vh * var(--i)); animation-timing-function: linear; animation-fill-mode: both; --ink: var(--archives-ink); }
+  [data-8b-live] #archives .archives__frame .archives__lens, [data-8b-live] #archives .archives__frame .archives__zoom { animation-range: cover 45vh cover calc(100% - 91vh); }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #archives .archives__frame .archives__lens, [data-8b-live] #archives .archives__frame .archives__zoom { animation-range: cover 25vh cover calc(100% - 35vh); }
+  [data-8b-live] #archives .archives__list > li > .archives__name { --archives-ink: 0; --ink: var(--archives-ink); transition: --archives-ink .6s cubic-bezier(.65, 0, .35, 1); }
+  [data-8b-live] #archives .archives__list > li > .archives__name.is-read { --archives-ink: 1; }
+  [data-8b-live] #archives .archives__frame { view-timeline: --archives-t1 block; view-timeline-inset: 0; }
+}
+}

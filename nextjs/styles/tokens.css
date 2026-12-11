@@ -1,0 +1,18 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #0d0d0d;
+  --color-2: #e6ebed;
+  --color-3: #d4dce5;
+  --color-4: #cbcfc6;
+  --color-5: #c5b9c4;
+  --color-6: #1b1b1b;
+  --color-7: #474747;
+  --color-8: #f6f8f9;
+  --font-1: "Reddit Sans", "Reddit Sans Fallback", Arial, sans-serif;
+  --font-2: "Playwrite US Trad", "Playwrite US Trad Fallback", Georgia, Arial, cursive;
+  --radius-1: 10px;
+  --shadow-1: 0 1px 1px color-mix(in srgb, var(--color-1) 22%, transparent), 0 12px 22px -12px color-mix(in srgb, var(--color-1) 55%, transparent);
+  --space-1: clamp(16px, 2.6vw, 30px);
+}
+}

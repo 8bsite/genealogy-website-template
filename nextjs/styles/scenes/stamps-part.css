@@ -1,0 +1,25 @@
+/* scene:stamps-part: from the HTML version's <style data-8b-part="scene:stamps-part"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #people .people__grid { view-timeline: --people-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #people .people__grid > li > .people__stamp, [data-8b-live] #people .people__grid > li > .people__name, [data-8b-live] #people .people__grid > li:is(:nth-of-type(1), :nth-of-type(4)) > .m-badge-2, [data-8b-live] #people .m-badge, [data-8b-live] #people .m-badge-3 { animation-timeline: --people-t1; animation-fill-mode: both; }
+[data-8b-live] #people .people__grid > li > .people__stamp { animation-range: cover 18vh cover calc(67.6329% - 36.1063vh); transform: none; }
+[data-8b-live] #people .people__grid > li > .people__name, [data-8b-live] #people .people__grid > li:is(:nth-of-type(1), :nth-of-type(4)) > .m-badge-2, [data-8b-live] #people .m-badge, [data-8b-live] #people .m-badge-3 { animation-name: people-h3-people-name-clippath; animation-timing-function: linear; }
+[data-8b-live] #people .people__grid > li > .people__name { animation-range: cover calc(59.9034% + 4.8309% * var(--i) - 29.9227vh - 3.8647vh * var(--i)) cover calc(83.0918% + 4.8309% * var(--i) - 48.4734vh - 3.8648vh * var(--i)); }
+[data-8b-live] #people .people__grid > li:nth-of-type(1) > .m-badge-2 { animation-range: cover calc(62.3188% - 31.8551vh) cover calc(85.5072% - 50.4058vh); }
+[data-8b-live] #people .m-badge { animation-range: cover calc(67.1498% - 35.7198vh) cover calc(90.3382% - 54.2705vh); }
+[data-8b-live] #people .m-badge-3 { animation-range: cover calc(71.9807% - 39.5845vh) cover calc(95.1691% - 58.1353vh); }
+[data-8b-live] #people .people__grid > li:nth-of-type(4) > .m-badge-2 { animation-range: cover calc(76.8116% - 43.4493vh) cover calc(100% - 62vh); }
+@keyframes people-div-people-stamp-translate-d { 0% { translate: var(--people-div-people-stamp-translate-from, 207px) var(--people-div-people-stamp-translate-from-2, 0px); } 100% { translate: 0px 0px; } }
+@keyframes people-div-people-stamp-translate-m { 0% { translate: var(--people-div-people-stamp-translate-from-m, 6.5px) var(--people-div-people-stamp-translate-from-2-m, 0px); } 100% { translate: 0px 0px; } }
+@keyframes people-div-people-stamp-rotate { 0% { rotate: 0deg; } 100% { rotate: var(--people-div-people-stamp-rotate-to, -1.5deg); } }
+@keyframes people-h3-people-name-clippath { 0% { clip-path: inset(0% 100% 0% 0%); } 99.998% { clip-path: inset(0% 0.0417% 0% 0%); } 100% { clip-path: inset(0%); } }
+@media (min-width: 900px) {
+  [data-8b-live] #people .people__grid > li > .people__stamp { animation-name: people-div-people-stamp-translate-d, people-div-people-stamp-rotate; animation-timing-function: var(--ease-power2-inout), cubic-bezier(0.65, 0, 0.35, 1); }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #people .people__grid > li > .people__stamp { animation-name: people-div-people-stamp-translate-m, people-div-people-stamp-rotate; }
+  [data-8b-live] #people .people__grid > li:nth-of-type(-n+2) > .people__stamp { animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+  [data-8b-live] #people .people__grid > li:is(:nth-of-type(3), :nth-of-type(4)) > .people__stamp { animation-timing-function: var(--ease-power2-inout), cubic-bezier(0.65, 0, 0.35, 1); }
+}
+}

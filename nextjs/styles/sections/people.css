@@ -1,0 +1,23 @@
+/* section:people: from the HTML version's <style data-8b-part="section:people"> block */
+@layer template.sections {
+#people { padding: 8px 0; }
+#people .people__sheet { overflow: clip; padding: 44px var(--space-1) 110px; display: grid; gap: 22px; }
+#people .people__title, #people .people__lead, #people .people__grid { position: relative; z-index: 1; }
+#people .people__title { font-size: clamp(42px, 11vw, 84px); }
+#people .people__lead { max-width: 32em; }
+#people .people__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 14px; margin-top: 18px; }
+#people .people__card { display: grid; gap: 8px; align-content: start; justify-items: start; }
+#people .people__stamp { width: 100%; aspect-ratio: 4 / 5; --stamp-r: 4px; }
+#people .people__card:nth-child(1) .people__stamp { transform: rotate(-1.5deg); }
+#people .people__card:nth-child(2) .people__stamp { transform: rotate(1.2deg); }
+#people .people__card:nth-child(3) .people__stamp { transform: rotate(-.8deg); }
+#people .people__card:nth-child(4) .people__stamp { transform: rotate(1.6deg); }
+#people .people__stamp img { filter: grayscale(1) contrast(1.05); object-position: 50% 22%; }
+#people .people__name { margin-top: 6px; }
+#people .people__ghost { position: absolute; right: -3%; bottom: -.3em; }
+@media (min-width: 900px) {
+  #people { padding: 14px 0; }
+  #people .people__sheet { padding: 56px 26px 160px; }
+  #people .people__grid { grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 40px; }
+}
+}

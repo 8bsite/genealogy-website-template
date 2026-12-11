@@ -1,0 +1,31 @@
+/* section:folder: from the HTML version's <style data-8b-part="section:folder"> block */
+@layer template.sections {
+#folder { padding: 8px 0; }
+#folder .folder__sheet { overflow: clip; padding: 44px var(--space-1) 110px; display: grid; gap: 22px; }
+#folder .folder__title, #folder .folder__lead, #folder .folder__set { position: relative; z-index: 1; }
+#folder .folder__title { font-size: clamp(42px, 11vw, 84px); }
+#folder .folder__lead { max-width: 30em; }
+#folder .folder__set { margin-top: 12px; }
+#folder .folder__tabs { display: flex; gap: 3px; padding-left: 10px; }
+#folder .folder__tab { flex: 0 1 auto; padding: 10px 14px 9px; border: 0; border-radius: var(--radius-1) var(--radius-1) 0 0; color: var(--color-6); font-family: var(--font-1); font-size: 12px; font-weight: 700; line-height: 1.2; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; transform: translateY(5px); transition: transform .35s cubic-bezier(.3,.7,.2,1); }
+#folder .folder__tab--pale { background: var(--color-2); }
+#folder .folder__tab--sage { background: var(--color-4); }
+#folder .folder__tab--mauve { background: var(--color-5); }
+#folder .folder__tab--light { background: var(--color-8); }
+#folder .folder__tab[aria-selected="true"] { transform: translateY(0); }
+#folder .folder__tab:focus-visible { outline: 2px solid var(--color-6); outline-offset: 2px; }
+@media (hover: hover) { #folder .folder__tab:hover { transform: translateY(-3px); } }
+#folder .folder__panel { display: grid; gap: 20px; padding: 22px 20px 26px; box-shadow: var(--shadow-1); }
+#folder .folder__panel[hidden] { display: none; }
+#folder .folder__light { background: var(--color-8); color: var(--color-6); }
+#folder .folder__photo { aspect-ratio: 4 / 3; --stamp-r: 5px; transform: rotate(-1.5deg); }
+#folder .folder__copy { display: grid; gap: 14px; align-content: start; }
+#folder .folder__inc { display: flex; flex-wrap: wrap; gap: 6px; }
+#folder .folder__ghost { position: absolute; left: -2%; bottom: -.3em; }
+@media (min-width: 900px) {
+  #folder { padding: 14px 0; }
+  #folder .folder__sheet { padding: 56px 26px 150px; }
+  #folder .folder__panel { grid-template-columns: 1.1fr 1fr; gap: 34px; padding: 30px 28px; align-items: center; }
+  #folder .folder__tab { padding: 11px 22px 10px; }
+}
+}

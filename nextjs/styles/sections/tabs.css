@@ -1,0 +1,29 @@
+/* section:tabs: from the HTML version's <style data-8b-part="section:tabs"> block */
+@layer template.sections {
+/* Each tab is wider than it shows: its root runs back under the sheet's edge, where the navigation clips it,
+   so resting, hovered, focused and current tabs all slide out of the sheet without leaving the desk between. */
+#tabs { position: fixed; z-index: 40; top: 0; left: 0; right: 0; height: 40px; display: flex; align-items: flex-end; gap: 2px; padding: 0 8px; pointer-events: none; clip-path: inset(-20px -20px 0 -20px); }
+#tabs .tabs__tab { pointer-events: auto; position: relative; flex: 1 1 0; display: grid; place-items: center; height: 46px; padding: 0 4px 16px; border-radius: var(--radius-1) var(--radius-1) 0 0; color: var(--color-6); font-family: var(--font-1); font-size: 10.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; text-decoration: none; white-space: nowrap; transform: translateY(16px); transition: transform .35s cubic-bezier(.3,.7,.2,1); }
+#tabs .tabs__tab--pale { background: var(--color-2); }
+#tabs .tabs__tab--blue { background: var(--color-3); }
+#tabs .tabs__tab--sage { background: var(--color-4); }
+#tabs .tabs__tab--mauve { background: var(--color-5); }
+#tabs .tabs__tab[aria-current="true"] { transform: translateY(10px); }
+#tabs .tabs__tab:focus-visible { outline: 2px solid var(--color-6); outline-offset: -4px; transform: translateY(12px); }
+#tabs .tabs__tab[aria-current="true"]:focus-visible { transform: translateY(8px); }
+@media (hover: hover) {
+  #tabs .tabs__tab:hover { transform: translateY(12px); }
+  #tabs .tabs__tab[aria-current="true"]:hover { transform: translateY(8px); }
+}
+@media (min-width: 900px) {
+  #tabs { top: 40px; bottom: auto; left: calc(50% + min(820px, 100% - 180px) / 2 - 18px); right: auto; width: 64px; height: auto; flex-direction: column; align-items: flex-start; gap: 4px; padding: 0; clip-path: inset(-20px -40px -20px 0); }
+  #tabs .tabs__tab { flex: none; width: 50px; height: 104px; padding: 0 0 0 17px; border-radius: 0 var(--radius-1) var(--radius-1) 0; writing-mode: vertical-rl; font-size: 11px; letter-spacing: .1em; transform: translateX(-17px); }
+  #tabs .tabs__tab[aria-current="true"] { transform: translateX(-9px); }
+  #tabs .tabs__tab:focus-visible { outline-offset: -5px; transform: translateX(-13px); }
+  #tabs .tabs__tab[aria-current="true"]:focus-visible { transform: translateX(-6px); }
+  @media (hover: hover) {
+    #tabs .tabs__tab:hover { transform: translateX(-13px); }
+    #tabs .tabs__tab[aria-current="true"]:hover { transform: translateX(-6px); }
+  }
+}
+}

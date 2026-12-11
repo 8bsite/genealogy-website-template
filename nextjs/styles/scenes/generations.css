@@ -1,0 +1,21 @@
+/* scene:generations: from the HTML version's <style data-8b-part="scene:generations"> block */
+@layer template.scenes {
+[data-8b-live] #case .case__track { height: 250vh; view-timeline: --case-track block; view-timeline-inset: 0; }
+[data-8b-live] #case .case__stage { position: sticky; top: 52px; height: calc(100vh - 60px); display: grid; align-content: center; }
+@media (min-width: 900px) { [data-8b-live] #case .case__stage { top: 4vh; height: 92vh; } }
+[data-8b-live] #case .case__chart, [data-8b-live] #case .case__lines path, [data-8b-live] #case .case__dot, [data-8b-live] #case .case__person > :not(.case__dot) { animation-timeline: --case-track; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #case .case__chart { animation-name: case-chart-back; animation-timing-function: linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1513, 0.18, 0.2113, 0.245, 0.2813, 0.32, 0.3612, 0.405, 0.4512, 0.5, 0.5488, 0.595, 0.6387, 0.68, 0.7188, 0.755, 0.7888, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1); animation-range: cover 93vh cover calc(93vh + 157vh * .86 / .892); transform-origin: 0% 50%; }
+[data-8b-live] #case .case__person--g1, [data-8b-live] #case .case__lines path[data-gen="1"] { --case-at: .06; --case-k: calc(var(--i) - 1); }
+[data-8b-live] #case .case__person--g2, [data-8b-live] #case .case__lines path[data-gen="2"] { --case-at: .33; --case-k: calc(var(--i) - 3); }
+[data-8b-live] #case .case__person--g3, [data-8b-live] #case .case__lines path[data-gen="3"] { --case-at: .6; --case-k: calc(var(--i) - 7); }
+[data-8b-live] #case .case__lines path { stroke-dasharray: 1; animation-name: case-line-draw; animation-range: cover calc(93vh + 157vh * var(--case-at) / .892) cover calc(93vh + 157vh * (var(--case-at) + .14) / .892); }
+[data-8b-live] #case .case__person:not(.case__person--g0) > .case__dot { animation-name: case-dot-grow; animation-range: cover calc(93vh + 157vh * (var(--case-at) + .1 + var(--case-k) * .008) / .892) cover calc(93vh + 157vh * (var(--case-at) + .17 + var(--case-k) * .008) / .892); }
+[data-8b-live] #case .case__person:not(.case__person--g0) > :not(.case__dot) { animation-name: case-label-write; animation-range: cover calc(93vh + 157vh * (var(--case-at) + .12 + var(--case-l) * .006) / .892) cover calc(93vh + 157vh * (var(--case-at) + .22 + var(--case-l) * .006) / .892); }
+[data-8b-live] #case .case__name { --case-l: calc(var(--case-k) * 2); }
+[data-8b-live] #case .case__meta { --case-l: calc(var(--case-k) * 2 + 1); }
+[data-8b-live] #case .case__open { --case-l: calc(var(--case-k) + 5); }
+@keyframes case-chart-back { 0% { scale: 2.1; } 100% { scale: 1; } }
+@keyframes case-line-draw { 0% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 0; } }
+@keyframes case-dot-grow { 0% { scale: 0; } 100% { scale: 1; } }
+@keyframes case-label-write { 0% { clip-path: inset(0% 100% 0% 0%); } 100% { clip-path: inset(0%); } }
+}

@@ -1,0 +1,19 @@
+/* section:fees: from the HTML version's <style data-8b-part="section:fees"> block */
+@layer template.sections {
+#fees { padding: 8px 0; }
+#fees .fees__sheet { overflow: clip; padding: 44px var(--space-1) 120px; display: grid; gap: 22px; }
+#fees .fees__title, #fees .fees__lead, #fees .fees__body { position: relative; z-index: 1; }
+#fees .fees__title { font-size: clamp(42px, 11vw, 84px); }
+#fees .fees__lead { max-width: 30em; }
+#fees .fees__list { border-top: 1px solid var(--color-6); }
+#fees .fees__item { display: grid; gap: 12px; padding: 26px 0 30px; border-bottom: 1px solid var(--color-6); }
+#fees .fees__price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+#fees .fees__amount { font-family: var(--font-1); font-size: clamp(34px, 4.6vw, 50px); font-weight: 800; line-height: 1; letter-spacing: -.04em; }
+#fees .fees__item .m-text { max-width: 34em; }
+#fees .fees__inc { display: flex; flex-wrap: wrap; gap: 6px; }
+#fees .fees__ghost { position: absolute; right: -3%; bottom: -.3em; }
+@media (min-width: 900px) {
+  #fees { padding: 14px 0; }
+  #fees .fees__sheet { padding: 56px 26px 170px; }
+}
+}

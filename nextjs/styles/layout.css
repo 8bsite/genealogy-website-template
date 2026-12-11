@@ -1,0 +1,8 @@
+/* layout: from the HTML version's <style data-8b-part="layout"> block */
+@layer template.layout {
+/* The sheet column: centred on the desk with room for the index tabs on its right (desktops), full width under the tab bar on phones. */
+.l-sheet { width: calc(100% - 16px); margin-inline: auto; }
+@media (min-width: 900px) {
+  .l-sheet { width: min(820px, 100% - 180px); margin-left: max(0px, (100% - min(820px, 100% - 180px) - 34px) / 2); margin-right: auto; }
+}
+}

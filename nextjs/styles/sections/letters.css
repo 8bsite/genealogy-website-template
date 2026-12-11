@@ -1,0 +1,19 @@
+/* section:letters: from the HTML version's <style data-8b-part="section:letters"> block */
+@layer template.sections {
+#letters { position: relative; padding: 70px 0 80px; color: var(--color-2); overflow: clip; }
+#letters .letters__head { display: grid; gap: 16px; margin-bottom: 34px; }
+#letters .letters__title { font-size: clamp(42px, 11vw, 84px); justify-self: start; }
+#letters .letters__lead { max-width: 30em; }
+#letters .letters__track { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px 18px; padding: 14px 16px 26px; }
+#letters .letters__item { flex: none; width: min(330px, 100%); min-height: 250px; display: grid; gap: 16px; align-content: space-between; padding: 22px 20px 20px; }
+#letters .letters__item:nth-child(4n+1) { transform: rotate(-1.6deg); }
+#letters .letters__item:nth-child(4n+2) { transform: rotate(1.2deg) translateY(10px); }
+#letters .letters__item:nth-child(4n+3) { transform: rotate(-.6deg); }
+#letters .letters__item:nth-child(4n) { transform: rotate(1.8deg) translateY(6px); }
+#letters .letters__sign { display: grid; gap: 2px; }
+#letters .letters__sign .m-text-3 { color: var(--color-7); }
+@media (min-width: 900px) {
+  #letters { padding: 110px 0 120px; }
+  #letters .letters__item { min-height: 270px; }
+}
+}
