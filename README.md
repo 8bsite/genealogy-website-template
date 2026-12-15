@@ -10,7 +10,7 @@ Genealogy website template: free HTML in one file, made for a family history res
 
 <p align="center"><a href="https://8bsite.github.io/genealogy-website-template/"><img src="previews/scroll.gif" alt="Genealogy website template: scrolling through the first sections" width="40%"></a><br><sub>Scroll animation</sub></p>
 
-## Use it with Claude Code, Cursor or Codex
+## Use it with Claude Code, Codex, GitHub Copilot or Cursor (Grok Build)
 
 Download the four files into your project folder (`curl.exe` in Windows PowerShell):
 
@@ -62,8 +62,8 @@ No agent? Click **[Use this template](https://github.com/new?template_name=genea
 
 ## Questions
 
-**Which parts of the page should stay, and how does Firefox display it?**  
-Do not touch the gate script, ids, data-8b attributes, listed classes, four portraits or fifteen chart entries. Firefox today, and anyone with reduced motion, gets no CSS scroll-driven animation and no smooth wheel: the family tree shows complete, the fee slip never turns and the letters wrap into a grid. Hovers still work. The nextjs folder keeps these scenes as CSS too, so it works as one of the [Next.js animation examples](https://8b.com/templates/animated-nextjs/) with no animation package.
+**Which parts of the page should stay, and how does an older browser display it?**  
+Do not touch the gate script, ids, data-8b attributes, listed classes, four portraits or fifteen chart entries. older browsers, and anyone with reduced motion, gets no CSS scroll-driven animation and no smooth wheel: the family tree shows complete, the fee slip never turns and the letters wrap into a grid. Hovers still work. The nextjs folder keeps these scenes as CSS too, so it works as one of the [Next.js animation examples](https://8b.com/templates/animated-nextjs/) with no animation package.
 
 **Does the enquiry form send anything?**  
 No. Not yet. As delivered, the enquiry form checks the fields, prints a thank-you line and empties itself, yet no enquiry leaves the page. To change that, route submissions through Formspree or Netlify Forms, or take out the form and its script. With JavaScript off no thank-you line shows, and the email copy button needs JavaScript and an https page.
@@ -91,9 +91,9 @@ cd my-site && npm install && npm run dev
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 121 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 121 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), :has(), cascade layers, small/dynamic viewport units). The scroll motion plays in Chrome and Edge 138+, Safari 26.2+ and Firefox 159+; in older browsers the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.4 from jsDelivr, 105 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.4 from jsDelivr, 105 KB; its scroll motion also plays in older browsers. Use one of the two files.
 
 ## License
 
